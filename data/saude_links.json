@@ -1,11 +1,13 @@
 {
-  "data": "2026-12-24T02:05:25.533698+00:00",
-  "links_testados": 1281,
-  "links_ativos": 662,
-  "links_caidos": 619,
-  "canais_removidos": 205,
+  "data": "2026-12-24T11:04:33.453474+00:00",
+  "links_testados": 1350,
+  "links_ativos": 566,
+  "links_caidos": 784,
+  "canais_removidos": 215,
   "canais_24h_filtrados": 11,
   "removidos_amostra": [
+    "24H Naruto Clássico (24 Horas)",
+    "24H Pica Pau (24 Horas)",
     "[24H] 101 Dalmatas (24 Horas)",
     "[24H] 3 Palavrinhas (24 Horas)",
     "[24H] 44 Gatos (24 Horas)",
@@ -43,8 +45,6 @@
     "[24H] As Tartarugas Ninja [S03] (24 Horas)",
     "[24H] As Tartarugas Ninja [S04] (24 Horas)",
     "[24H] As Tartarugas Ninja [S05] (24 Horas)",
-    "[24H] As Terriveis Aventuras de Billy e Mandy (24 Horas)",
-    "[24H] Baby Looney Tunes (24 Horas)",
-    "[24H] Barbie Dreamhouse Adventures (24 Horas)"
+    "[24H] As Terriveis Aventuras de Billy e Mandy (24 Horas)"
   ]
 }
