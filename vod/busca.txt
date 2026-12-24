@@ -43228,7 +43228,6 @@ Exilio em Azul - Maviye Sürgün	s	E
 Eu Tenho Um Problema - Bir Derdim Var	s	E
 Eu sou Mae - Sandık Kokusu	s	E
 Eternamente Apaixonados	s	E
-The Eternal Fragrance (2026)	s	E
 Em Meio à Tempestade (2024)	s	E
 Eu sou o Conde Mais Bonito (2025)	s	E
 A Esposa Perfeita Um Desaparecimento Misterioso	s	E
@@ -43530,7 +43529,6 @@ O Fim da Rua 4K	f	F
 O Fio da Meada	f	F
 Feel What You Feel (2026)	s	F
 Fulfill (2026)	s	F
-The First Sight of Nanyang Overseas Chinese (2026)	s	F
 A Familia do meu Marido - Kocamın Ailesi	s	F
 A Familia e um Teste - A.B.I. – Aile Bir Imtihandir	s	F
 A Forca do Amor - Sevdam Alabora	s	F
@@ -43581,7 +43579,6 @@ Frontera Verde	s	F
 Fui um Objeto Sexual A Mulher na TV Espanhola	s	F
 Fuufu Ijou, Koibito Miman.	s	F
 Os Fosters: Família Adotiva	s	F
-The Fall of El Mayo	s	F	2026
 The Famous Five	s	F
 The Fated Magical Princess Who Made Me a Princesss	s	F
 The Ferragnez: La Serie	s	F
@@ -43669,6 +43666,7 @@ The Gallerist	f	G
 The Gallerist 4K	f	G
 The Guilty	s	G
 Gold Land (2026)	s	G
+The Grand ioso Tour	s	G
 A Gaiola Dourada - Altın Kafes	s	G
 Genio - Deha	s	G
 Graos de Perola - İnci Taneleri	s	G
@@ -45953,6 +45951,15 @@ Tubarões do Triângulo das Bermudas	f	T
 Tudo de Novo, Mais Uma Vez 4K	f	T
 Turning Point: Generation 9/11	f	T
 Twisted Sister	f	T
+The Dungeon of Black Company	s	T
+The Elite Army Rangers	s	T
+The Endgame_ Um Conto de Vingança	s	T
+The Equalizer - A Protetora	s	T
+The Eternal Fragrance	s	T	2026
+The Fall of El Mayo	s	T
+The First Sight of Nanyang Overseas Chinese	s	T	2026
+The Garden Comunidade ou Seita	s	T
+The Genius Prince’s Guide to Raising a Nation Out of Debt	s	T
 Time The Series	s	T
 Toquio em Abril E...	s	T
 Traia me Se for Capaz	s	T
