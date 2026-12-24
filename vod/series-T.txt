@@ -249,7 +249,7 @@ The Comeback		2	29
 The Comey Rule		2	4
 The Con	2020	2	8
 The Confession Tapes		2	7
-The Crow Club	2026	2	14
+The Crow Club		2	14
 The Crown	2016	2	60
 The Curse	2023	2	10
 The Cut Brasil		2	8
@@ -263,7 +263,7 @@ The Day I Became a God		2	12
 The Defective		2	16
 The Demon Kings Daughter is Too Kind		2	12
 The Demon Prince of Momochi House		2	12
-The Detective Is Already Dead		2	20
+The Detective Is Already Dead		2	18
 The Deuce		2	25
 The Devil is a Part-Timer!		2	48
 The Devil Punisher		2	20
@@ -278,30 +278,26 @@ The Dropout	2022	2	8
 The Drops of God		2	24
 The Duke of Death and His Maid		2	60
 The Duke's Son Claims He Won't Love Me, But Showers Me with Adoration		2	12
-The Dungeon of Black Company		2	12
 The Early Spring		2	24
 The Eddy		2	8
 The Edge of Horizon	2026	2	3
-The Elite Army Rangers		2	4
 The Elusive Samurai		2	19
 The Eminence in Shadow	2022	2	32
 The End		2	10
 The End of an Era		2	6
 The End of the F***ing World		2	16
 The End of the Fing World		2	16
-The Endgame_ Um Conto de Vingança		2	10
+The Endgame: Um Conto de Vingança		2	10
 The Epoch of Miyu	2026	2	5
 The Equalizer		2	73
-The Equalizer - A Protetora		2	74
-The Eternal Fragrance	2026	2	33
+The Equalizer A Protetora		2	74
 The Exiled Heavy Knight Knows How to Game the System	2026	2	23
 The Expanse	2015	2	62
 The Fable	2024	2	25
 The Fabulous		2	8
-The Faithful		3	6
-The Fall		3	17
-The Fall and Rise of Reggie Dinkins		3	6
-The Fall of El Mayo		3	3
+The Faithful		2	6
+The Fall		2	17
+The Fall and Rise of Reggie Dinkins		2	6
 The Familiar of Zero		3	49
 The Family		3	5
 The Family Circumstances of the Irregular Witch		3	12
@@ -315,7 +311,6 @@ The Fire	2026	3	20
 The Fire Hunter		3	30
 The First Jasmine		3	40
 The First Sight Of Nanyang		3	25
-The First Sight of Nanyang Overseas Chinese	2026	3	25
 The Fix		3	10
 The Fixers		3	10
 The Flash - O Último Vingador	1990	3	22
@@ -334,9 +329,8 @@ The Fruit of Evolution: Before I Knew It, My Life Had It Made	2021	3	12
 The Fruit of Grisaia S2		3	28
 The Game		3	20
 The Game Towards Zero		3	32
-The Garden Comunidade ou Seita		3	6
+The Garden: Comunidade ou Seita		3	6
 The Gene of AI		3	12
-The Genius Prince’s Guide to Raising a Nation Out of Debt		3	12
 The Get Down		3	11
 THE GHOST IN THE SHELL	2026	3	10
 The Gifted	2017	3	28
@@ -350,13 +344,32 @@ The Globe: Batalha de Chefs		3	6
 The Globe Batalha dos Chefes		3	5
 The God of High School	2020	3	13
 The Good Bad Mother		3	14
-The Good Daughter	2026	3	6
+The Good Daughter	2026	3	4
 The Good Doctor		3	126
 The Good Doctor: O Bom Doutor	2017	3	126
 The Good Fight	2017	3	49
 The Good Lord Bird		3	7
 The Good Place	2016	3	50
 The Good Wife - Pelo Direito de Recomeçar		3	156
+The Goop Lab		3	6
+The Gorilla God's Go-To Girl	2025	3	12
+The Gorilla Gods Go To Girl		3	12
+The Grand-ioso Tour	2026	3	3
+The Grand Tour		3	46
+The Great	2020	3	30
+The Great Grape Ape Show		3	16
+The Great North	2021	3	97
+The Great Pottery Throw Down		3	10
+The Greatest Demon Lord Is Reborn as a Typical Nobody		3	12
+The Hardy Boys		3	31
+The Head Mistério na Antártida		3	13
+The Healer Who Was Banished From His Party, Is, in Fact, the Strongest		3	12
+The Heart Killers		3	12
+The Heike Story		3	11
+The Heir		3	42
+The Helpful Fox Senko-san		3	12
+The Heroic Legend of Arslan S2		3	33
+The Hidden Dungeon Only I Can Enter		3	12
 The High School Heroes	2021	3	8
 The Highschool Life of a Fudanshi		3	12
 The Holy Grail of Eris		3	12
@@ -385,19 +398,19 @@ The Killing Kind		3	6
 The King Eternal Monarch		3	16
 The King of Fighters Destiny		3	24
 The King's Avatar		3	27
-The Klutzy Class Monitor and the Girl with the Short Skirt		3	12
-The Knick	2014	3	20
-The L Word		3	70
-The L Word- Generation Q		3	18
-The L Word: Geração Q		3	8
-The Lady and the Dale		3	4
-The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		3	11
-The Last Kingdom	2015	3	46
-The Last Oath	2026	3	24
-The Last of Us	2023	3	16
-The Last Summoner		3	12
-The Last Woodsmen		3	25
-The Leftovers		3	28
+The Klutzy Class Monitor and the Girl with the Short Skirt		4	12
+The Knick	2014	4	20
+The L Word		4	70
+The L Word- Generation Q		4	18
+The L Word: Geração Q		4	8
+The Lady and the Dale		4	4
+The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	11
+The Last Kingdom	2015	4	46
+The Last Oath	2026	4	24
+The Last of Us	2023	4	16
+The Last Summoner		4	12
+The Last Woodsmen		4	25
+The Leftovers		4	28
 The Liberator	2020	4	4
 The Lie We Lived In	2026	4	8
 The Little Drummer Girl		4	6
@@ -485,19 +498,19 @@ The Quintessential Quintuplets		4	24
 The Rain		4	20
 The Rainmaker	2025	4	11
 The Ranch		4	36
-The Rap Game		4	3
-The Real CSI: Miami		4	10
-The Real Housewives of London		4	12
-The Real Housewives of Orange County		4	17
-The Real Housewives of Salt Lake City	2020	4	16
-The Real Murders on Elm Street		4	12
-The Red Line: Vidas Cruzadas		4	8
-The Red Ranger Becomes an Adventurer in Another World		4	12
-The Red Sleeve	2021	4	17
-The Reincarnation Of The Strongest Exorcist In Another World		4	13
-The Republic of Sarah		4	13
-The Resident		4	107
-The Rest Is Football		4	2
+The Rap Game		5	3
+The Real CSI: Miami		5	10
+The Real Housewives of London		5	12
+The Real Housewives of Orange County		5	17
+The Real Housewives of Salt Lake City	2020	5	16
+The Real Murders on Elm Street		5	12
+The Red Line: Vidas Cruzadas		5	8
+The Red Ranger Becomes an Adventurer in Another World		5	12
+The Red Sleeve	2021	5	17
+The Reincarnation Of The Strongest Exorcist In Another World		5	13
+The Republic of Sarah		5	13
+The Resident		5	107
+The Rest Is Football		5	2
 The Returned		5	10
 The Revenge Lover	2025	5	8
 The Righteous Gemstones		5	36
@@ -585,19 +598,19 @@ The Warrior Princess and the Barbaric King		5	12
 The Watch		5	8
 The Water Magician		5	12
 The Way Back to You	2026	5	6
-The Weakest Tamer Began a Journey to Pick Up Trash		5	12
-The White Lotus	2021	5	21
-The White Princess		5	8
-The White Queen		5	10
-The Wild Adventures of Blinky Bill		5	52
-The Wild Days		5	8
-The Wilds: Vidas Selvagens	2020	5	18
-The Witch Store Reopens		5	10
-The Witcher	2019	5	32
-The Witcher: A Origem	2022	5	4
-The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat		5	4
-The World Ends With You The Animation		5	12
-The World God Only Knows S3		5	36
+The Weakest Tamer Began a Journey to Pick Up Trash		6	12
+The White Lotus	2021	6	21
+The White Princess		6	8
+The White Queen		6	10
+The Wild Adventures of Blinky Bill		6	52
+The Wild Days		6	8
+The Wilds: Vidas Selvagens	2020	6	18
+The Witch Store Reopens		6	10
+The Witcher	2019	6	32
+The Witcher: A Origem	2022	6	4
+The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat		6	4
+The World Ends With You The Animation		6	12
+The World God Only Knows S3		6	36
 The World Is Dancing		6	13
 The World of GOLDEN EGGS		6	11
 The World’s Strongest Rearguard		6	12
@@ -685,19 +698,19 @@ Todo Tempo do Mundo		6	12
 Todo va a estar bien		6	8
 Todos Amam Diamantes	2023	6	8
 Todos Mentem		6	6
-Todos os Crimes da Louva a Deus		6	8
-Todos os Tubarões do Mundo	2025	6	6
-Todxs Nós		6	7
-Tohai Ura Rate Mahjong Tohai Roku		6	12
-Tojima Wants to Be a Kamen Rider	2025	6	24
-Tokko		6	13
-Tokusatsu GaGaGa		6	7
-Tokyo 24-ku		6	12
-Tokyo Babylon		6	1
-Tokyo Ghoul	2014	6	48
-Tokyo Love Story		6	11
-Tokyo Magnitude 8.0		6	11
-Tokyo Majin Gakuen Kenpucho: Tou		6	14
+Todos os Crimes da Louva a Deus		7	8
+Todos os Tubarões do Mundo	2025	7	6
+Todxs Nós		7	7
+Tohai Ura Rate Mahjong Tohai Roku		7	12
+Tojima Wants to Be a Kamen Rider	2025	7	24
+Tokko		7	13
+Tokusatsu GaGaGa		7	7
+Tokyo 24-ku		7	12
+Tokyo Babylon		7	1
+Tokyo Ghoul	2014	7	48
+Tokyo Love Story		7	11
+Tokyo Magnitude 8.0		7	11
+Tokyo Majin Gakuen Kenpucho: Tou		7	14
 Tokyo Override		7	6
 Tokyo Ravens		7	23
 Tokyo Revengers	2021	7	97
@@ -785,19 +798,19 @@ Transamazônica: Uma Estrada para o Passado		7	6
 Transatlântico		7	7
 TRANSFORMACAO		7	10
 Transformers: A Centelha da Terra		7	32
-Transformers: A Nova Geração		7	37
-Transformers: Armada		7	26
-Transformers Cyberverse		7	62
-Transformers: Prime	2010	7	65
-Transformers: Super-God Masterforce		7	41
-Transformers: War for Cybertron		7	6
-Transformers: War for Cybertron: O Cerco	2020	7	6
-Transformers: War for Cybertron: O Nascer da Terra		7	6
-Transformers: War for Cybertron: O Reino		7	6
-Transit		7	15
-Transparent		7	40
-Transplant: Uma Nova Vida		7	39
-Trapaceiros - Fraudadores - Sahtekarlar		7	22
+Transformers: A Nova Geração		8	37
+Transformers: Armada		8	26
+Transformers Cyberverse		8	62
+Transformers: Prime	2010	8	65
+Transformers: Super-God Masterforce		8	41
+Transformers: War for Cybertron		8	6
+Transformers: War for Cybertron: O Cerco	2020	8	6
+Transformers: War for Cybertron: O Nascer da Terra		8	6
+Transformers: War for Cybertron: O Reino		8	6
+Transit		8	15
+Transparent		8	40
+Transplant: Uma Nova Vida		8	39
+Trapaceiros - Fraudadores - Sahtekarlar		8	22
 Trapped		8	20
 Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs	2022	8	24
 Tratamento de Choque	2012	8	170
@@ -885,19 +898,19 @@ Tudo Bem, Isso é Amor		8	16
 Tudo Bem Nao Ser Normal		8	16
 Tudo Culpa Dela		8	8
 Tudo é Justo	2025	8	17
-Tudo Igual… SQN	2022	8	18
-Tudo leva a Merdenburgo		8	9
-Tudo na Panela		8	10
-Tudo Novo de Novo		8	12
-Tudo ou Nada: Juventus		8	8
-Tudo ou nada: Seleçao Brasileira		8	5
-Tudo ou Nada: Tottenham Hotspur		8	9
-Tudo Pede Salvação		8	12
-Tudo por Ouro		8	176
-Tudo Por Um Like		8	8
-Tudo pra Ontem	2023	8	8
-Tudo que amamos		8	8
-Tudo Sob Controle		8	4
+Tudo Igual… SQN	2022	9	18
+Tudo leva a Merdenburgo		9	9
+Tudo na Panela		9	10
+Tudo Novo de Novo		9	12
+Tudo ou Nada: Juventus		9	8
+Tudo ou nada: Seleçao Brasileira		9	5
+Tudo ou Nada: Tottenham Hotspur		9	9
+Tudo Pede Salvação		9	12
+Tudo por Ouro		9	176
+Tudo Por Um Like		9	8
+Tudo pra Ontem	2023	9	8
+Tudo que amamos		9	8
+Tudo Sob Controle		9	4
 Tudo Sobre os Washingtons		9	10
 Tulsa King	2022	9	39
 Túmulos que Falam		9	3
