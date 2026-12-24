@@ -1,14 +1,14 @@
 {
-  "data": "2026-12-24T02:05:12.618723+00:00",
+  "data": "2026-12-24T21:44:27.227192+00:00",
   "testadas": 1,
   "adicionadas": 0,
   "duplicadas": 0,
   "rejeitadas": 1,
   "detalhes": [
     {
-      "servidor": "http://aponteiecair.lat:80/get.php",
+      "servidor": "http://4t75eg.cloud/get.php",
       "status": "offline",
-      "detalhe": "API Xtream falhou (URLError) | Fallback M3U: Servidor inacessível (URLError)"
+      "detalhe": "API Xtream retornou HTML (possível bloqueio de IP de datacenter) | Fallback M3U: Servidor retornou página HTML (possível bloqueio de IP de datacenter/região)"
     }
   ]
 }
